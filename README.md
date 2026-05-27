@@ -25,4 +25,4 @@ I write code that finds security risks, analyzes malware, and keeps corporate da
 
 ---
 
-📬 **Let's chat:** [LinkedIn Coming Soon] | orlandojohnpaul123@gmail.com
+📬 **Let's chat:** https://www.linkedin.com/in/johnpaul-orlando-39ab3a402/ | orlandojohnpaul123@gmail.com
